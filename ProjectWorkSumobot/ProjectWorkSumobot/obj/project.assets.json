@@ -45,23 +45,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\simone.rinaldi\\.nuget\\packages\\": {},
+    "C:\\Users\\simone.nicosanti\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\simone.rinaldi\\Documents\\ProjectWorkSumoBot\\ProjectWorkSumobot\\ProjectWorkSumobot.csproj",
+      "projectUniqueName": "Z:\\Informatica\\Sumobot\\SumobotGambling\\ProjectWorkSumobot\\ProjectWorkSumobot\\ProjectWorkSumobot.csproj",
       "projectName": "ProjectWorkSumobot",
-      "projectPath": "C:\\Users\\simone.rinaldi\\Documents\\ProjectWorkSumoBot\\ProjectWorkSumobot\\ProjectWorkSumobot.csproj",
-      "packagesPath": "C:\\Users\\simone.rinaldi\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\simone.rinaldi\\Documents\\ProjectWorkSumoBot\\ProjectWorkSumobot\\obj\\",
+      "projectPath": "Z:\\Informatica\\Sumobot\\SumobotGambling\\ProjectWorkSumobot\\ProjectWorkSumobot\\ProjectWorkSumobot.csproj",
+      "packagesPath": "C:\\Users\\simone.nicosanti\\.nuget\\packages\\",
+      "outputPath": "Z:\\Informatica\\Sumobot\\SumobotGambling\\ProjectWorkSumobot\\ProjectWorkSumobot\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\simone.rinaldi\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\simone.nicosanti\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],

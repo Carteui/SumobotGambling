@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "UIzFmmELYMk=",
+  "dgSpecHash": "pa9uUlqthr4=",
   "success": true,
-  "projectFilePath": "C:\\Users\\simone.rinaldi\\Documents\\ProjectWorkSumoBot\\ProjectWorkSumobot\\ProjectWorkSumobot.csproj",
+  "projectFilePath": "Z:\\Informatica\\Sumobot\\SumobotGambling\\ProjectWorkSumobot\\ProjectWorkSumobot\\ProjectWorkSumobot.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\simone.rinaldi\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.9\\microsoft.aspnetcore.app.internal.assets.10.0.9.nupkg.sha512"
+    "C:\\Users\\simone.nicosanti\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.9\\microsoft.aspnetcore.app.internal.assets.10.0.9.nupkg.sha512"
   ],
   "logs": []
 }
